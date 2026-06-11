@@ -1,0 +1,183 @@
+
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نحن بننجح - عكس كلامهم</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Cairo', 'Tahoma', sans-serif;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+header {
+  padding: 40px 20px;
+  animation: fadeIn 1s ease-in;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  background: linear-gradient(90deg, #38bdf8, #22c55e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #cbd5e1;
+}
+
+.quotes {
+  margin: 40px auto;
+  max-width: 800px;
+}
+
+.quote {
+  background: rgba(255,255,255,0.05);
+  border-right: 4px solid #22c55e;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+  font-size: 1.3rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease;
+}
+
+.quote.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  padding: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid rgba(34, 197, 94, 0.3);
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(34, 197, 94, 0.4);
+}
+
+.card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.caption {
+  font-size: 1rem;
+  color: #e2e8f0;
+  padding: 5px 0;
+  font-weight: bold;
+}
+
+.thanks {
+  margin: 60px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  border-radius: 20px;
+  max-width: 700px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  animation: pulse 2s infinite;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+ 0%, 100% { transform: scale(1); }
+ 50% { transform: scale(1.02); }
+}
+
+footer {
+  margin-top: 50px;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>قلتو ما بننجح؟</h1>
+  <p>أها شوفونا اسي ❤️</p>
+</header>
+
+<section class="quotes">
+  <div class="quote">الناس البتتكلم ورا ضهرك، هي زاتها الوراك في الصف</div>
+  <div class="quote">البداية الصعبة ما معناها النهاية الصعبة</div>
+  <div class="quote">شغلنا هو الرد الوحيد على كلامهم</div>
+</section>
+
+<section class="gallery">
+  <div class="card">
+    <img src="xx.jpg" alt="صورة الفريق">
+    <p class="caption"> محمد سليمان- 
+ هو جسر التواصل بين لغة الآلات ولغة الناس. يترجم التعقيد التقني إلى أدوات بسيطة تخدم المستخدم. ابتكاره في تبسيط الحلول يجعل التكنولوجيا أقرب وأكثر فائدة للجميع.
+ </p>
+  </div>
+  
+  <div class="card">
+    <img src="dd.jpg" alt="صورة الفريق">
+    <p class="caption">عبير صلاح الدين - تمثل الدقة والتنظيم في أبهى صوره. بعقلها التحلي وقدرتها على تفكيك المشكلات المعقدة، تحول الأنظمة الفوضوية إلى هياكل تعمل بسلاسة. وجودها ضمانة أن كل تفصيلة تقنية في مكانها الصحيح.</p>
+  </div>
+  
+  <div class="card">
+    <img src="ww.jpg" alt="صورة الفريق">
+    <p class="caption">ايناس كمال -  تمثل روح التطوير المستمر. بعقلها المرن وشغفها بالتعلم، تتابع كل جديد في عالم التقنية وتوظفه لرفع كفاءة العمل. التزامها بالجودة هو ما يحافظ على تقدم الأنظمة خطوة بخطوة.</p>
+  </div>
+  
+  <div class="card">
+    <img src="aa.jpg" alt="صورة الفريق">
+    <p class="caption">امير ادم -  يجمع بين العمق التقني والرؤية العملية. لا يكتفي بحل المشكلة، بل يبني حلولاً تمنع تكرارها. صبره في التعامل مع الأعطال وهدوءه تحت الضغط يجعلانه المرجع الذي يعتمد عليه الفريق وقت الأزمات.</p>
+  </div>
+</section>
+
+<section class="thanks">
+  شكراً لكل فرد في الفريق...  
+  تعبكم، صبركم، وإيمانكم هو السبب في إننا وصلنا هنا 🙏
+</section>
+
+<a href="ameer.html" style="display:inline-block; margin-top:30px; padding:12px 25px; background:#fbbf24; color:#000; text-decoration:none; border-radius:10px; font-weight:bold;">
+  اقرا رسالتنا عن عدم الاستهتار بالناس →
+</a>
+
+<footer>
+  abu gamar | 2026
+</footer>
+
+<script>
+const quotes = document.querySelectorAll('.quote');
+quotes.forEach((q, i) => {
+  setTimeout(() => {
+    q.classList.add('show');
+  }, i * 400);
+});
+</script>
+
+</body>
+</html>
